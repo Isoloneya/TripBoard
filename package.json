@@ -1,0 +1,32 @@
+{
+  "name": "tripboard",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "setup": "npm install",
+    "web": "npm run dev -w web",
+    "mobile": "npm start -w mobile",
+    "build": "npm run build -w web",
+    "test": "tsx --test tests/*.test.ts",
+    "check": "tsc --noEmit -p apps/web && tsc --noEmit -p apps/mobile",
+    "e2e": "node tests/web.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.14",
+    "@types/node": "^24",
+    "@types/react": "~19.1.10",
+    "@types/react-dom": "~19.1.0",
+    "typescript": "~5.9.2",
+    "tsx": "^4",
+    "playwright": "^1.58",
+    "prettier": "^3"
+  },
+  "overrides": {
+    "@expo/metro-config": {
+      "postcss": "8.5.35"
+    }
+  }
+}

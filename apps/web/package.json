@@ -1,0 +1,20 @@
+{
+  "name": "web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack -H 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@trip/shared": "*",
+    "next": "^16",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "lucide-react": "^0.577.0",
+    "maplibre-gl": "^5",
+    "tailwindcss": "^4",
+    "@tailwindcss/postcss": "^4",
+    "@fontsource/manrope": "^5"
+  }
+}

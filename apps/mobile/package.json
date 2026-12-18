@@ -1,0 +1,19 @@
+{
+  "name": "mobile",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=../../.env ../../node_modules/expo/bin/cli start"
+  },
+  "dependencies": {
+    "@maplibre/maplibre-react-native": "^10.4.2",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/netinfo": "11.4.1",
+    "@trip/shared": "*",
+    "expo": "~54.0.0",
+    "expo-sqlite": "~16.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-url-polyfill": "^2"
+  }
+}

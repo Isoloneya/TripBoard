@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "TripBoard",
+    "slug": "tripboard",
+    "version": "1.0.0",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": false,
+    "ios": { "bundleIdentifier": "app.tripboard.mobile" },
+    "android": { "package": "app.tripboard.mobile" },
+    "plugins": ["expo-sqlite", "@maplibre/maplibre-react-native"]
+  }
+}
