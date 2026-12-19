@@ -3,7 +3,9 @@
   "private": true,
   "main": "index.js",
   "scripts": {
-    "start": "node --env-file-if-exists=../../.env ../../node_modules/expo/bin/cli start"
+    "start": "node --env-file-if-exists=../../.env ../../node_modules/expo/bin/cli start",
+    "android": "expo run:android",
+    "ios": "expo run:ios"
   },
   "dependencies": {
     "@maplibre/maplibre-react-native": "^10.4.2",
@@ -12,8 +14,10 @@
     "@trip/shared": "*",
     "expo": "~54.0.0",
     "expo-sqlite": "~16.0.0",
+    "expo-system-ui": "~6.0.9",
     "react": "19.1.0",
     "react-native": "0.81.5",
     "react-native-url-polyfill": "^2"
-  }
+  },
+  "version": "1.0.0"
 }

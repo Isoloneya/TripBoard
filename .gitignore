@@ -7,6 +7,12 @@ dist/
 *.tsbuildinfo
 *.log
 .local/
+.vercel/
+apps/mobile/android/
+apps/mobile/ios/
+*.jks
+*.keystore
+*.apk
 
 supabase/.temp/
 next-env.d.ts

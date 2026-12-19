@@ -16,5 +16,11 @@
     "tailwindcss": "^4",
     "@tailwindcss/postcss": "^4",
     "@fontsource/manrope": "^5"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "@types/node": "^24",
+    "@types/react": "~19.1.10",
+    "@types/react-dom": "~19.1.0"
   }
 }

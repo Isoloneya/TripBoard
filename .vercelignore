@@ -1,0 +1,17 @@
+.env*
+**/.env*
+**/.next
+**/.expo
+**/node_modules
+**/dist
+**/*.tsbuildinfo
+.local
+tests
+docs
+supabase
+TripBoardAC.md
+apps/mobile/*
+!apps/mobile/package.json
+apps/web/src/app/api/demo
+apps/web/src/lib/demo.ts
+apps/web/next-env.d.ts

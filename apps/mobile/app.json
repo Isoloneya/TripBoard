@@ -4,10 +4,23 @@
     "slug": "tripboard",
     "platforms": ["ios", "android"],
     "version": "1.0.0",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": false,
     "ios": { "bundleIdentifier": "app.tripboard.mobile" },
-    "android": { "package": "app.tripboard.mobile" },
+    "android": {
+      "package": "app.tripboard.mobile",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#EB5325",
+        "foregroundImage": "./assets/foreground.png"
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
     "plugins": ["expo-sqlite", "@maplibre/maplibre-react-native"]
   }
 }

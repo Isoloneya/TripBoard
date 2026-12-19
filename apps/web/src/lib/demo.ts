@@ -1,5 +1,5 @@
 import { PGlite } from "@electric-sql/pglite";
-import { readFileSync } from "node:fs";
+import { readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 export const owner = "10000000-0000-4000-8000-000000000001";
 export const editor = "10000000-0000-4000-8000-000000000002";
@@ -12,12 +12,10 @@ export async function database(root: string) {
  create schema auth;create table auth.users(id uuid primary key,email text);
  create function auth.uid() returns uuid language sql stable as $$select nullif(current_setting('test.uid',true),'')::uuid$$;
  insert into auth.users values('${owner}','Олена@demo'),('${editor}','Максим@demo'),('${viewer}','Софія@demo'),('${other}','Тарас@demo');`);
-  await db.exec(
-    readFileSync(
-      resolve(root, "supabase/migrations/20261218214816_tripboard.sql"),
-      "utf8",
-    ),
-  );
+  const migrations = resolve(root, "supabase/migrations");
+  for (const name of readdirSync(migrations).filter(file => file.endsWith(".sql")).sort()) {
+    await db.exec(readFileSync(resolve(migrations, name), "utf8"));
+  }
   await db.exec(`insert into trips values('${demoId}','Вікенд у Парижі','2027-05-14','2027-05-16','EUR');
  insert into trip_members values('${demoId}','${owner}','owner','Олена'),('${demoId}','${editor}','editor','Максим'),('${demoId}','${viewer}','viewer','Софія');
  insert into places(trip_id,day,position,name,lat,lng,note,cost,visit_time) values
